@@ -336,6 +336,23 @@
       "is_docker": false,
       "service_port": "3065",
       "releases": {
+        "3.6.1-1": {
+          "changelog": "v3.6.1-1\n1.上游 agent2api v3.6.1 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
+          "updated_at": "2026-11-28T19:58:27+08:00",
+          "os_min_version": "1.2.0401",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.1-1/agent2api-3.6.1-1-amd64.fpk",
+              "size": 27221607,
+              "sha256": "8e9d4d81608ae5a1eb5f710d5a6d326f1a8664e33907285fe1bfe82aff1847fe"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.1-1/agent2api-3.6.1-1-arm64.fpk",
+              "size": 25591225,
+              "sha256": "45774f50da249b0feb47cc2c3446571069415d0374dc988b32e5012127ccd1db"
+            }
+          }
+        },
         "3.5.1-1": {
           "changelog": "v3.5.1-1\n1.上游 agent2api v3.5.1 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
           "updated_at": "2026-11-24T20:14:52+08:00",
@@ -384,23 +401,6 @@
               "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.4.2-1/agent2api-3.4.2-1-arm64.fpk",
               "size": 16773297,
               "sha256": "897f4a75288212ae78d2da4d2882ab0d104f64f350153b5145829efa23e7a578"
-            }
-          }
-        },
-        "3.4.1-1": {
-          "changelog": "v3.4.1-1\n1.上游 agent2api v3.4.1 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
-          "updated_at": "2026-11-04T19:31:47+08:00",
-          "os_min_version": "1.2.0401",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.4.1-1/agent2api-3.4.1-1-amd64.fpk",
-              "size": 17034248,
-              "sha256": "e79ab053d16a08fdfafb18ee84d138bbfda87fa9dd99565d1cda66ad6308e0ac"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.4.1-1/agent2api-3.4.1-1-arm64.fpk",
-              "size": 16272346,
-              "sha256": "4be7fb75f95c7ebb83207d5bc5f259cd477ee580e4524572fdd80e728547297a"
             }
           }
         }
