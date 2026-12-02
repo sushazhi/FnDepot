@@ -248,6 +248,21 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
+        "3.2.18": {
+          "changelog": "v3.2.18\n1.上游 MoviePilot v3.2.18 更新内容——**音乐整理**：高级设置新增默认关闭的「艺人规范名归一」，可按 MusicBrainz 统一整理目录与音频标签中的艺人署名；支持中文或拉丁别名回退策略，相关输入项和开关也重新分组…；**订阅活动**：支持按天查看、筛选指定日期，以及一键展开或收起；每天独立加载、分页和重试，查找历史活动更方便；**界面外观**：网页端毛玻璃效果调整为默认关闭，仍可在主题设置中按需开启",
+          "updated_at": "2026-12-02T05:26:36+08:00",
+          "os_min_version": "1.1.3104",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.18/moviepilot-3.2.18-amd64.fpk",
+              "size": 244238136
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.18/moviepilot-3.2.18-arm64.fpk",
+              "size": 235981108
+            }
+          }
+        },
         "3.2.12": {
           "changelog": "v3.2.12\n1.上游 MoviePilot v3.2.12 更新内容——**下载与订阅**：优化下载器繁忙响应慢时的任务确认机制，避免订阅重复下载同一资源或丢失下载记录；手动与交互下载支持自动转换为 TMDB 媒体信息；修复设置了“开始集数”的剧集在订…；**识别与整理**：订阅及测试的自定义识别词支持用 `@global` 引入全局规则；名称识别测试支持预览最终重命名与目标目录；修复 `[B7858E21]` 等校验码误判集数、片…；**音乐刮削整理**：「系统设置…",
           "updated_at": "2026-11-24T21:54:12+08:00",
@@ -290,21 +305,6 @@
             "arm": {
               "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.5/moviepilot-3.2.5-arm64.fpk",
               "size": 235007110
-            }
-          }
-        },
-        "3.2.3": {
-          "changelog": "v3.2.3\n1.上游 MoviePilot v3.2.3 更新内容——修复自定义剧集组的缺失季集计算，按所选剧集组重新识别；恢复订阅的严格媒体身份匹配，减少同名内容误匹配；搜索与下载共享站点流控，保留频控错误原因，减少无效重试；完善缺少元数据时的整理任务处理与结果结算，修复 Agent 定时任务的执行账号归属",
-          "updated_at": "2026-11-03T19:00:47+08:00",
-          "os_min_version": "1.1.3104",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.3/moviepilot-3.2.3-amd64.fpk",
-              "size": 243147003
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.3/moviepilot-3.2.3-arm64.fpk",
-              "size": 234917262
             }
           }
         }
