@@ -248,6 +248,21 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
+        "3.3.1": {
+          "changelog": "v3.3.1\n1.上游 MoviePilot v3.3.1 更新内容——**整理任务复核**：重新设计人工复核界面，支持搜索、按存储和执行步骤筛选，以及批量重新整理、确认完成或放弃任务；待处理与后台重试状态更清晰，批量操作可查看逐项失败原因；**综艺与衍生内容识别**：支持识别加更、纯享、抢鲜、花絮、番外等内容；“仅保留最新版本”按内容变体分别清理，衍生内容入库不再误计入正片订阅进度，重命名模板可使用 `{{varia…；**订阅与搜索提速**：RSS 刷新和订阅搜索…",
+          "updated_at": "2026-12-06T20:36:46+08:00",
+          "os_min_version": "1.1.3104",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.1/moviepilot-3.3.1-amd64.fpk",
+              "size": 244390620
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.1/moviepilot-3.3.1-arm64.fpk",
+              "size": 236128825
+            }
+          }
+        },
         "3.2.18": {
           "changelog": "v3.2.18\n1.上游 MoviePilot v3.2.18 更新内容——**音乐整理**：高级设置新增默认关闭的「艺人规范名归一」，可按 MusicBrainz 统一整理目录与音频标签中的艺人署名；支持中文或拉丁别名回退策略，相关输入项和开关也重新分组…；**订阅活动**：支持按天查看、筛选指定日期，以及一键展开或收起；每天独立加载、分页和重试，查找历史活动更方便；**界面外观**：网页端毛玻璃效果调整为默认关闭，仍可在主题设置中按需开启",
           "updated_at": "2026-12-02T05:26:36+08:00",
@@ -292,21 +307,6 @@
               "size": 235217011
             }
           }
-        },
-        "3.2.5": {
-          "changelog": "v3.2.5\n1.上游 MoviePilot v3.2.5 更新内容——以下汇总主项目 v3.2.4 发布后（北京时间 2026 年 11 月 4 日 07:54 起）的前后端及 App 变化；iOS App 采用独立版本号，目前为 v1.2.1；下载与订阅：保留合集中的真实集号，修复缺集被误记为已下载、订阅提前完成的问题；Transmission 临时通信故障支持自动重连重试；整理与网盘：完善远程存储覆盖整理时的临时文件命名，修复 115 等存储的重命名兼容问题",
-          "updated_at": "2026-11-09T20:58:43+08:00",
-          "os_min_version": "1.1.3104",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.5/moviepilot-3.2.5-amd64.fpk",
-              "size": 243231473
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.5/moviepilot-3.2.5-arm64.fpk",
-              "size": 235007110
-            }
-          }
         }
       },
       "preview_urls": [
@@ -336,6 +336,23 @@
       "is_docker": false,
       "service_port": "3065",
       "releases": {
+        "3.6.3": {
+          "changelog": "v3.6.3\n1.上游 agent2api v3.6.3 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
+          "updated_at": "2026-12-06T20:09:56+08:00",
+          "os_min_version": "1.2.0401",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.3/agent2api-3.6.3-amd64.fpk",
+              "size": 29119717,
+              "sha256": "2e05fa8d3897b60d7562893f512a58746fe2b276fdc516baf442b8d2c6ce6f49"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.3/agent2api-3.6.3-arm64.fpk",
+              "size": 27345393,
+              "sha256": "a1f4730847e05e62fba6ccc440408c02665d776321a16aace37d0fefb589c55c"
+            }
+          }
+        },
         "3.6.1-1": {
           "changelog": "v3.6.1-1\n1.上游 agent2api v3.6.1 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
           "updated_at": "2026-11-28T19:58:27+08:00",
@@ -384,23 +401,6 @@
               "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.5.0-1/agent2api-3.5.0-1-arm64.fpk",
               "size": 23822208,
               "sha256": "e99a34b38e77c7d737be530c77bcbefc3d017ea919c2af172446abd39266d274"
-            }
-          }
-        },
-        "3.4.2-1": {
-          "changelog": "v3.4.2-1\n1.上游 agent2api v3.4.2 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
-          "updated_at": "2026-11-05T19:08:29+08:00",
-          "os_min_version": "1.2.0401",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.4.2-1/agent2api-3.4.2-1-amd64.fpk",
-              "size": 17556542,
-              "sha256": "c646445c5039d6da13fb310dda8b70a58947304110339152223eff586d148bc1"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.4.2-1/agent2api-3.4.2-1-arm64.fpk",
-              "size": 16773297,
-              "sha256": "897f4a75288212ae78d2da4d2882ab0d104f64f350153b5145829efa23e7a578"
             }
           }
         }
