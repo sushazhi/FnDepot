@@ -76,9 +76,9 @@
         }
       },
       "preview_urls": [
-        "./logmanager/Preview/logmanager1.png",
-        "./logmanager/Preview/logmanager2.png",
-        "./logmanager/Preview/logmanager3.png"
+        "./logmanager/Preview/logmanager1.jpg",
+        "./logmanager/Preview/logmanager2.jpg",
+        "./logmanager/Preview/logmanager3.jpg"
       ]
     },
     "qbittorrent": {
@@ -164,9 +164,9 @@
         }
       },
       "preview_urls": [
-        "./qbittorrent/Preview/qbittorrent1.png",
-        "./qbittorrent/Preview/qbittorrent2.png",
-        "./qbittorrent/Preview/qbittorrent3.png"
+        "./qbittorrent/Preview/qbittorrent1.jpg",
+        "./qbittorrent/Preview/qbittorrent2.jpg",
+        "./qbittorrent/Preview/qbittorrent3.jpg"
       ]
     },
     "transmission": {
@@ -237,9 +237,9 @@
         }
       },
       "preview_urls": [
-        "./transmission/Preview/transmission-dark.png",
-        "./transmission/Preview/transmission-light.png",
-        "./transmission/Preview/transmission-mobile.png"
+        "./transmission/Preview/transmission-dark.jpg",
+        "./transmission/Preview/transmission-light.jpg",
+        "./transmission/Preview/transmission-mobile.jpg"
       ]
     },
     "moviepilot": {
@@ -325,8 +325,8 @@
         }
       },
       "preview_urls": [
-        "./moviepilot/Preview/moviepilot1.png",
-        "./moviepilot/Preview/moviepilot2.png"
+        "./moviepilot/Preview/moviepilot1.jpg",
+        "./moviepilot/Preview/moviepilot2.jpg"
       ]
     },
     "agent2api": {
@@ -513,8 +513,8 @@
         }
       },
       "preview_urls": [
-        "./cli2api/Preview/cli2api1.png",
-        "./cli2api/Preview/cli2api2.png"
+        "./cli2api/Preview/cli2api1.jpg",
+        "./cli2api/Preview/cli2api2.jpg"
       ]
     },
     "mihomo": {

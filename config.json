@@ -154,8 +154,8 @@
       "sha256_from_asset_digest": true,
       "version_from_asset": true,
       "preview_urls": [
-        "./cli2api/Preview/cli2api1.png",
-        "./cli2api/Preview/cli2api2.png"
+        "./cli2api/Preview/cli2api1.jpg",
+        "./cli2api/Preview/cli2api2.jpg"
       ],
       "run_as": "package",
       "install_type": "",
