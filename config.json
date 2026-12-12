@@ -125,11 +125,6 @@
         "arm": "-arm64"
       },
       "sha256_from_asset_digest": true,
-      "preview_urls": [
-        "./agent2api/Preview/agent2api1.png",
-        "./agent2api/Preview/agent2api2.png",
-        "./agent2api/Preview/agent2api3.png"
-      ],
       "run_as": "package",
       "install_type": "",
       "is_docker": false

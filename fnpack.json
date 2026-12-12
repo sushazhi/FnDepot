@@ -419,12 +419,7 @@
             }
           }
         }
-      },
-      "preview_urls": [
-        "./agent2api/Preview/agent2api1.png",
-        "./agent2api/Preview/agent2api2.png",
-        "./agent2api/Preview/agent2api3.png"
-      ]
+      }
     },
     "cli2api": {
       "display_name": "CLI2API",
