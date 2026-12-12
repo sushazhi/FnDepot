@@ -51,3 +51,13 @@ jobs:
             git commit -m "🤖 自动同步最新版本 $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push origin HEAD
           fi
+
+      # jsDelivr 对 GitHub 分支文件最长缓存 12 小时。国内客户端常走 CDN，
+      # 不主动 purge 就会“索引已经推上去了，客户端还显示上一个版本”。
+      - name: 刷新 jsDelivr 缓存
+        run: |
+          for path in fnpack.json README.md; do
+            echo "purge $path"
+            curl -sS --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$path" || true
+            echo
+          done
