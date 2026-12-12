@@ -351,6 +351,23 @@
       "is_docker": false,
       "service_port": "3065",
       "releases": {
+        "3.6.8": {
+          "changelog": "v3.6.8\n1.上游 agent2api v3.6.8 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
+          "updated_at": "2026-12-12T03:48:34+08:00",
+          "os_min_version": "1.2.0401",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.8/agent2api-3.6.8-amd64.fpk",
+              "size": 33971029,
+              "sha256": "fb33c6a868b342ab48ed503d24150b11774b6718471ca1f53745e45e055717e4"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.8/agent2api-3.6.8-arm64.fpk",
+              "size": 32166214,
+              "sha256": "4b6e16d73232c585735e7236c0b8b649bc98a6b72f10ccfc480c2e0f3c789bb5"
+            }
+          }
+        },
         "3.6.6": {
           "changelog": "v3.6.6\n1.上游 agent2api v3.6.6 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
           "updated_at": "2026-12-09T21:46:17+08:00",
@@ -399,23 +416,6 @@
               "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.3/agent2api-3.6.3-arm64.fpk",
               "size": 27345393,
               "sha256": "a1f4730847e05e62fba6ccc440408c02665d776321a16aace37d0fefb589c55c"
-            }
-          }
-        },
-        "3.6.1-1": {
-          "changelog": "v3.6.1-1\n1.上游 agent2api v3.6.1 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
-          "updated_at": "2026-11-28T19:58:27+08:00",
-          "os_min_version": "1.2.0401",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.1-1/agent2api-3.6.1-1-amd64.fpk",
-              "size": 27221607,
-              "sha256": "8e9d4d81608ae5a1eb5f710d5a6d326f1a8664e33907285fe1bfe82aff1847fe"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.1-1/agent2api-3.6.1-1-arm64.fpk",
-              "size": 25591225,
-              "sha256": "45774f50da249b0feb47cc2c3446571069415d0374dc988b32e5012127ccd1db"
             }
           }
         }
@@ -543,6 +543,23 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
+        "1.19.34-11": {
+          "changelog": "**Full Changelog**: https://github.com/sushazhi/fnos-mihomo/compare/v1.19.34.3...v1.19.34-11",
+          "updated_at": "2026-12-12T01:32:57+08:00",
+          "os_min_version": "1.1.3100",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.34-11/mihomo-1.19.34-11-amd64.fpk",
+              "size": 33540774,
+              "sha256": "175097862d887f05f9f155812b5d24281cbd2431bbd68c9b5c95aaffcb4aeac6"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.34-11/mihomo-1.19.34-11-arm64.fpk",
+              "size": 31516420,
+              "sha256": "6ed731519abce817bb04a9d4811c0b70e7fe040857d0c2a27a9704150dc518ee"
+            }
+          }
+        },
         "1.19.34.3": {
           "changelog": "**Full Changelog**: https://github.com/sushazhi/fnos-mihomo/compare/v1.19.34...v1.19.34.3",
           "updated_at": "2026-12-04T21:40:32+08:00",
@@ -591,23 +608,6 @@
               "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.33.2/mihomo-1.19.33.2-arm64.fpk",
               "size": 31501775,
               "sha256": "cac3230bd844a53b1e5a52c6799699376b9d7f74e653db4a3be644778a4469ed"
-            }
-          }
-        },
-        "1.19.33.1": {
-          "changelog": "**Full Changelog**: https://github.com/sushazhi/fnos-mihomo/compare/v1.19.33...v1.19.33.1",
-          "updated_at": "2026-10-30T15:59:27+08:00",
-          "os_min_version": "1.1.3100",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.33.1/mihomo-1.19.33.1-amd64.fpk",
-              "size": 33517933,
-              "sha256": "8b69e6a26352cc8ba591d997c1adb78f5173b8eb70936ccca37c81598bdad5c3"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.33.1/mihomo-1.19.33.1-arm64.fpk",
-              "size": 31502735,
-              "sha256": "fa71a67ee3c0014d2f5d1d60ce1ee8923b0b0efe8ef84caeed454ff7d6a7dc65"
             }
           }
         }
