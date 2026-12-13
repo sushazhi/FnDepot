@@ -219,21 +219,6 @@
               "size": 16042927
             }
           }
-        },
-        "4.1.3.3": {
-          "changelog": "更新日志\nv4.1.3.3:\n1. transmission-daemon 改为 Alpine musl 全静态编译，去除 glibc 动态库依赖\n2. WebUI 更换为基于 Go+React 的 trpanel 管理面板",
-          "updated_at": "2026-09-19T22:10:11+08:00",
-          "os_min_version": "1.1.3105",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-transmission/releases/download/v4.1.3.3/transmission-4.1.3.3-amd64.fpk",
-              "size": 16359323
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-transmission/releases/download/v4.1.3.3/transmission-4.1.3.3-arm64.fpk",
-              "size": 15809132
-            }
-          }
         }
       },
       "preview_urls": [
@@ -351,6 +336,23 @@
       "is_docker": false,
       "service_port": "3065",
       "releases": {
+        "3.6.9": {
+          "changelog": "v3.6.9\n1.上游 agent2api v3.6.9 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
+          "updated_at": "2026-12-13T02:30:17+08:00",
+          "os_min_version": "1.2.0401",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.9/agent2api-3.6.9-amd64.fpk",
+              "size": 34229354,
+              "sha256": "c6163aeff278dafc2e39bd9240ef89d79582ad710516cabfc16edfde03397c69"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.9/agent2api-3.6.9-arm64.fpk",
+              "size": 32426288,
+              "sha256": "4d2b18651c83318732288bfdc129dab5a9ab75213f704b87fa07727f9214b6c0"
+            }
+          }
+        },
         "3.6.8": {
           "changelog": "v3.6.8\n1.上游 agent2api v3.6.8 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
           "updated_at": "2026-12-12T03:48:34+08:00",
@@ -399,23 +401,6 @@
               "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.4/agent2api-3.6.4-arm64.fpk",
               "size": 31756406,
               "sha256": "dd94a64990521269a49b1b97ec00d058513c4537977498b1b76859e246eb8ec7"
-            }
-          }
-        },
-        "3.6.3": {
-          "changelog": "v3.6.3\n1.上游 agent2api v3.6.3 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
-          "updated_at": "2026-12-06T20:09:56+08:00",
-          "os_min_version": "1.2.0401",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.3/agent2api-3.6.3-amd64.fpk",
-              "size": 29119717,
-              "sha256": "2e05fa8d3897b60d7562893f512a58746fe2b276fdc516baf442b8d2c6ce6f49"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.3/agent2api-3.6.3-arm64.fpk",
-              "size": 27345393,
-              "sha256": "a1f4730847e05e62fba6ccc440408c02665d776321a16aace37d0fefb589c55c"
             }
           }
         }
