@@ -233,6 +233,21 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
+        "3.3.4": {
+          "changelog": "v3.3.4\n1.上游 MoviePilot v3.3.4 更新内容——＞ **升级前请备份自定义通知模板。** 系统会自动迁移兼容的模板。若某个场景使用了旧版 Markdown 富文本，或模板无法转换，该场景会恢复默认模板，升级后需重新配置；**通知模板支持预览和试发**。下载、入库、添加订阅和订阅完成四种通知都可分别编辑标题、正文和 HTML 富文本。可插入变量，用真实记录预览效果，没有历史记录也能保存模板；**全局通知设置直接显示在「消息 & 交互」页面**。修…",
+          "updated_at": "2026-12-15T12:41:50+08:00",
+          "os_min_version": "1.1.3104",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.4/moviepilot-3.3.4-amd64.fpk",
+              "size": 50061444
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.4/moviepilot-3.3.4-arm64.fpk",
+              "size": 50016372
+            }
+          }
+        },
         "3.3.1": {
           "changelog": "v3.3.1\n1.上游 MoviePilot v3.3.1 更新内容——**整理任务复核**：重新设计人工复核界面，支持搜索、按存储和执行步骤筛选，以及批量重新整理、确认完成或放弃任务；待处理与后台重试状态更清晰，批量操作可查看逐项失败原因；**综艺与衍生内容识别**：支持识别加更、纯享、抢鲜、花絮、番外等内容；“仅保留最新版本”按内容变体分别清理，衍生内容入库不再误计入正片订阅进度，重命名模板可使用 `{{varia…；**订阅与搜索提速**：RSS 刷新和订阅搜索…",
           "updated_at": "2026-12-06T20:36:46+08:00",
@@ -277,21 +292,6 @@
               "size": 235798261
             }
           }
-        },
-        "3.2.7": {
-          "changelog": "v3.2.7\n1.上游 MoviePilot v3.2.7 更新内容——以下汇总主项目 v3.2.6 首次发布后（北京时间 2026 年 11 月 12 日 14:13 起）的前后端及 App 变化；iOS App 使用独立版本号，本次涉及 v1.2.…；通知与渠道授权：在用户管理中统一处理机器人使用申请、审批、权限及停用，支持关联已有网页账号，并迁移原有渠道白名单；修复微信、Slack、VoceChat、Synology Chat…；媒体识别与分类：共享并缓存非 T…",
-          "updated_at": "2026-11-17T20:02:57+08:00",
-          "os_min_version": "1.1.3104",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.7/moviepilot-3.2.7-amd64.fpk",
-              "size": 243460850
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.7/moviepilot-3.2.7-arm64.fpk",
-              "size": 235217011
-            }
-          }
         }
       },
       "preview_urls": [
@@ -321,6 +321,23 @@
       "is_docker": false,
       "service_port": "3065",
       "releases": {
+        "3.6.10": {
+          "changelog": "v3.6.10\n1.上游 agent2api v3.6.10 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
+          "updated_at": "2026-12-15T03:34:48+08:00",
+          "os_min_version": "1.2.0401",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.10/agent2api-3.6.10-amd64.fpk",
+              "size": 34340113,
+              "sha256": "8f3ba341d8666062a79fe1a46366a34573ab2fe22d486c82d1cad2bf2969ceb1"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.10/agent2api-3.6.10-arm64.fpk",
+              "size": 32535540,
+              "sha256": "aa86fe2779d400f06d45a86f5b922f44cb64d71742e48b49ce9e46db3c6dc88c"
+            }
+          }
+        },
         "3.6.9": {
           "changelog": "v3.6.9\n1.上游 agent2api v3.6.9 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
           "updated_at": "2026-12-13T02:30:17+08:00",
@@ -369,23 +386,6 @@
               "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.6/agent2api-3.6.6-arm64.fpk",
               "size": 32017361,
               "sha256": "64a8d3f9e5549576b71c0862b4ea2c765b941392c194e47f0a256379197b01bf"
-            }
-          }
-        },
-        "3.6.4": {
-          "changelog": "v3.6.4\n1.上游 agent2api v3.6.4 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
-          "updated_at": "2026-12-08T22:39:09+08:00",
-          "os_min_version": "1.2.0401",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.4/agent2api-3.6.4-amd64.fpk",
-              "size": 33530436,
-              "sha256": "1c3ff21973e43b440766a2649786fcf4bb9445d040b62d5fd80d94dcf07d53c3"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.4/agent2api-3.6.4-arm64.fpk",
-              "size": 31756406,
-              "sha256": "dd94a64990521269a49b1b97ec00d058513c4537977498b1b76859e246eb8ec7"
             }
           }
         }
