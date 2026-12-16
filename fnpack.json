@@ -321,6 +321,23 @@
       "is_docker": false,
       "service_port": "3065",
       "releases": {
+        "3.7.1": {
+          "changelog": "v3.7.1\n1.上游 agent2api v3.7.1 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
+          "updated_at": "2026-12-16T22:35:35+08:00",
+          "os_min_version": "1.2.0401",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.7.1/agent2api-3.7.1-amd64.fpk",
+              "size": 33602755,
+              "sha256": "0818b0021a9905a50c17a0294546965f8e50f5c2694ee6937530057d34604678"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.7.1/agent2api-3.7.1-arm64.fpk",
+              "size": 31748917,
+              "sha256": "16f798b3b4e2e779327e7ef3e6874bcce7107a76ed1604f10d4290e992517b5c"
+            }
+          }
+        },
         "3.6.10": {
           "changelog": "v3.6.10\n1.上游 agent2api v3.6.10 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
           "updated_at": "2026-12-15T03:34:48+08:00",
@@ -371,23 +388,6 @@
               "sha256": "4b6e16d73232c585735e7236c0b8b649bc98a6b72f10ccfc480c2e0f3c789bb5"
             }
           }
-        },
-        "3.6.6": {
-          "changelog": "v3.6.6\n1.上游 agent2api v3.6.6 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
-          "updated_at": "2026-12-09T21:46:17+08:00",
-          "os_min_version": "1.2.0401",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.6/agent2api-3.6.6-amd64.fpk",
-              "size": 33804863,
-              "sha256": "4ea9c66fd15ebcfd90cd65d2cb92202f2e4b9c20501d64e63a48ef2c64aa00e0"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.6/agent2api-3.6.6-arm64.fpk",
-              "size": 32017361,
-              "sha256": "64a8d3f9e5549576b71c0862b4ea2c765b941392c194e47f0a256379197b01bf"
-            }
-          }
         }
       }
     },
@@ -413,6 +413,23 @@
       "is_docker": false,
       "service_port": "3010",
       "releases": {
+        "0.8.18-1": {
+          "changelog": "## cli2api 0.8.18-1（上游 v0.8.18）\n\nv0.8.18-1\n1.上游 cli2api 同步至 v0.8.18（零源码改动）\n2.DevEco Code 浏览器登录现在能处理授权页以 application/x-www-form-urlencoded 表单 POST 提交的回调。此前只读取 query string，tempToken / siteId / code 这些表单字段会被丢掉，登录报 code mismatch。\n\n---\n\n上游仓库：[`caigee-cmd/cli2api`](https://github.com/caigee-cmd/cli2api)（锁定 `v0.8.18`）\n\n| 文件 | 说明 |\n| --- | --- |\n| `cli2api-0.8.18-1-amd64.fpk` | x86_64 |\n| `cli2api-0.8.18-1-arm64.fpk` | ARM64 |\n| `SHA256SUMS.txt` | 校验和 |",
+          "updated_at": "2026-12-16T21:57:09+08:00",
+          "os_min_version": "1.2.0401",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-cli2api/releases/download/v0.8.18/cli2api-0.8.18-1-amd64.fpk",
+              "size": 87216952,
+              "sha256": "3be10509511b666e769a8791ee7c0eadfb893919db1d6b647b8ba955ea45c54f"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-cli2api/releases/download/v0.8.18/cli2api-0.8.18-1-arm64.fpk",
+              "size": 85195380,
+              "sha256": "e2a2b12d177cced69942495fc976e9494dac4787bd9d7d65f78168412292a1c4"
+            }
+          }
+        },
         "0.7.27-1": {
           "changelog": "## cli2api 0.7.27-1（上游 v0.7.27）\n\nv0.7.27-1\n1.上游 cli2api 同步至 v0.7.27（零源码改动）\n2.账号批量导入确认弹窗加宽（md / 约 32rem），内边距略增，提供商卡片、区域切换与操作按钮不再显得挤。\n3.码道（CodeArts）控制台「导入凭证」恢复正常：适配器按控制台查找的位置暴露导入器，粘贴 codearts-oauth-v1 凭证不再返回 unsupported_format。\n4.码道（CodeArts）聊天在签名之后补发 WorkBuddy tip 28527f4 / hub ＃723 会话头：账号级稳定的 x-ot-session-id 与 user-session-id，以及每请求新的 x-ot-trace-id（不进入 SignedHeaders），避免华为云把每次请求都当成新建并发会话。\n5.Codex 模型目录新增上游客户端 / CLIProxyAPI 列表中的 gpt-6.1-terra（GPT-6.1 Terra），字段结构与同代 gpt-6.1-sol 一致。\n6.请求日志清理不再在 request_attempts、request_usage_details、request_stream_diagnostics 里留下孤儿行：清理改为在同一事务里显式删除子表行，不再依赖 ON DELETE CASCADE——该级联在任何未设置 PRAGMA foreign_keys 的连接上都不生效。\n7.PRAGMA foreign_keys 改为写进 SQLite DSN，连接池新开的每条连接都遵守已声明的级联，而不只是启动时执行过 Exec 的那一条。\n8.用量页「费用」选项卡的时间范围跟随 CLI2API_LOG_RETENTION_DAYS，不再写死 7 天；调大保留期后能看到更早的费用历史。\n\n---\n\n上游仓库：[`caigee-cmd/cli2api`](https://github.com/caigee-cmd/cli2api)（锁定 `v0.7.27`）\n\n| 文件 | 说明 |\n| --- | --- |\n| `cli2api-0.7.27-1-amd64.fpk` | x86_64 |\n| `cli2api-0.7.27-1-arm64.fpk` | ARM64 |\n| `SHA256SUMS.txt` | 校验和 |",
           "updated_at": "2026-11-08T19:21:40+08:00",
@@ -461,23 +478,6 @@
               "download_url": "https://github.com/sushazhi/fnos-cli2api/releases/download/v0.7.9/cli2api-0.7.9-1-arm64.fpk",
               "size": 81563951,
               "sha256": "2e202636bd34d53d6d356bcacfae6962df68987c58eff695c26a46187285dd6a"
-            }
-          }
-        },
-        "0.6.22-1": {
-          "changelog": "## cli2api 0.6.22-1（上游 v0.6.22）\n\nv0.6.22-1\n1.上游 cli2api 同步至 v0.6.22（零源码改动）\n2.每个账号可以把自己的真实模型映射成对外名字，也可以限制自己只接选中的目录模型。\n3.额度耗尽的账号现在仍可路由到免费模型。Qoder 目录中部分模型单价为零（limited_time_free 标签或 price_factor 为零），请求不消耗积分，但路由池原先无条件排除所有额度耗尽的账号，导致这些账号的免费模型无账号可用。路由池现在在缓存模型列表的同时记录上游报价为零的模型，额度过滤对命中该名单的请求予以豁免。未报价的模型不视为免费；豁免按请求模型限定，额度耗尽的账号依旧不会出现在付费模型的路由上。\n4.Qoder 聊天请求现在发送目录里的网关模型键。模型目录同时给出一个易读的公网 ID（qwen3.8-flash）和一个不同的网关键（qfmodel）。Worker 发送前会用账号目录把公网 ID 解析一遍，但进程内 COSY 客户端此前直接把调用方传入的名字填进 model_config.key。在只按映射键路由的账号上，这个请求不会得到任何响应——网关把它挂着，客户端一直等到自己的超时，既没有错误也没有数据。路由池现在记录目录给出的「公网 ID → 网关键」映射，聊天请求携带映射后的键。目录未给出不同键的账号保持公网 ID 原样。\n5.修复 Qoder 多轮工具调用被上游以 400 InvalidParameter: messages with role \"tool\" must be a response to a preceeding message with \"tool_calls\" 拒绝的问题。上游网关只在前一条 assistant 消息的 content 为字符串时，才把它携带的 tool_calls 登记为可配对；OpenAI 客户端对纯工具调用轮次发送的正是 \"content\": null，导致调用未登记、后续 role:\"tool\" 消息被拒。进程内直连客户端现在会把工具调用轮次的 null content 改写为空字符串（网关接受该形状）；工具调用 id、工具结果与其他内容形状均原样保留。\n6.WorkBuddy 每日签到成功后立即清除对应账号的冷却，让恢复的积分可以马上参与调度。\n\n---\n\n上游仓库：[`caigee-cmd/cli2api`](https://github.com/caigee-cmd/cli2api)（锁定 `v0.6.22`）\n\n| 文件 | 说明 |\n| --- | --- |\n| `cli2api-0.6.22-1-amd64.fpk` | x86_64 |\n| `cli2api-0.6.22-1-arm64.fpk` | ARM64 |\n| `SHA256SUMS.txt` | 校验和 |",
-          "updated_at": "2026-10-18T16:55:08+08:00",
-          "os_min_version": "1.2.0401",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-cli2api/releases/download/v0.6.22/cli2api-0.6.22-1-amd64.fpk",
-              "size": 82950197,
-              "sha256": "818f4802764cbdf1e88e3993d3c2fe531c89f208448423ef2ab94764ad98e7db"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-cli2api/releases/download/v0.6.22/cli2api-0.6.22-1-arm64.fpk",
-              "size": 81310172,
-              "sha256": "3cbe39d5ae12a371de60b4457cfc322d838dd4be489cdb87049f70f22708642a"
             }
           }
         }
