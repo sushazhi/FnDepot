@@ -174,38 +174,7 @@
       "install_type": "",
       "is_docker": false,
       "service_port": "",
-      "releases": {
-        "4.1.4.0": {
-          "changelog": "更新日志\nv4.1.4.0:\n1. Transmission 上游升级到 4.1.4：transmission-daemon 于 Alpine 容器内 musl 全静态编译，CI 自动重建 arm64/amd64 双架构\n2. WebUI 面板（SeedArk）在构建时自动取最新 release，无需改 manifest\n3. 本条目由 GitHub Actions 月末检查上游后自动生成",
-          "updated_at": "2026-10-26T22:15:34+08:00",
-          "os_min_version": "1.1.3105",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-transmission/releases/download/v4.1.4.0/transmission-4.1.4.0-amd64.fpk",
-              "size": 16799022
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-transmission/releases/download/v4.1.4.0/transmission-4.1.4.0-arm64.fpk",
-              "size": 16222559
-            }
-          }
-        },
-        "4.1.3.4": {
-          "changelog": "更新日志\nv4.1.3.4:\n1. transmission-daemon 改为 Alpine musl 全静态编译，去除 glibc 动态库依赖\n2. WebUI 更换为基于 Go+React 的 SeedArk 管理面板（原名 trpanel）",
-          "updated_at": "2026-09-26T22:15:35+08:00",
-          "os_min_version": "1.1.3105",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-transmission/releases/download/v4.1.3.4/transmission-4.1.3.4-amd64.fpk",
-              "size": 16611650
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-transmission/releases/download/v4.1.3.4/transmission-4.1.3.4-arm64.fpk",
-              "size": 16042927
-            }
-          }
-        }
-      },
+      "releases": {},
       "preview_urls": [
         "./transmission/Preview/transmission-dark.jpg",
         "./transmission/Preview/transmission-light.jpg",
@@ -321,6 +290,23 @@
       "is_docker": false,
       "service_port": "3065",
       "releases": {
+        "3.7.3": {
+          "changelog": "v3.7.3\n1.上游 agent2api v3.7.3 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
+          "updated_at": "2026-12-18T17:50:21+08:00",
+          "os_min_version": "1.2.0401",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.7.3/agent2api-3.7.3-amd64.fpk",
+              "size": 33774848,
+              "sha256": "baa2ef36ebafd9723189733beb32dd79021cf2b76f1e3508c8e1fa0546affc5b"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.7.3/agent2api-3.7.3-arm64.fpk",
+              "size": 31910518,
+              "sha256": "6b06a77ce045d884f435138b1f36b2193da94dbdc2e1f13cd0f004611cbcff35"
+            }
+          }
+        },
         "3.7.2": {
           "changelog": "v3.7.2\n1.上游 agent2api v3.7.2 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
           "updated_at": "2026-12-17T18:01:44+08:00",
@@ -369,23 +355,6 @@
               "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.10/agent2api-3.6.10-arm64.fpk",
               "size": 32535540,
               "sha256": "aa86fe2779d400f06d45a86f5b922f44cb64d71742e48b49ce9e46db3c6dc88c"
-            }
-          }
-        },
-        "3.6.9": {
-          "changelog": "v3.6.9\n1.上游 agent2api v3.6.9 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
-          "updated_at": "2026-12-13T02:30:17+08:00",
-          "os_min_version": "1.2.0401",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.9/agent2api-3.6.9-amd64.fpk",
-              "size": 34229354,
-              "sha256": "c6163aeff278dafc2e39bd9240ef89d79582ad710516cabfc16edfde03397c69"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.6.9/agent2api-3.6.9-arm64.fpk",
-              "size": 32426288,
-              "sha256": "4d2b18651c83318732288bfdc129dab5a9ab75213f704b87fa07727f9214b6c0"
             }
           }
         }
