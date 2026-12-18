@@ -118,7 +118,7 @@
       "service_port": "3065",
       "maintainer": "aimod-cc",
       "maintainer_url": "https://github.com/aimod-cc/agent2api",
-      "distributor": "sushazhi",
+      "distributor": "yukihana",
       "distributor_url": "https://github.com/sushazhi/fnos-agent2api",
       "arch_suffix": {
         "x86": "-amd64",
