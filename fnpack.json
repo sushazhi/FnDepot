@@ -233,6 +233,21 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
+        "3.3.6": {
+          "changelog": "v3.3.6\n1.上游 MoviePilot v3.3.6 更新内容——**插件通知** 在「消息 & 交互」的通知模板中，可为已接入的插件设置通用模板，也可按插件单独覆盖。编辑时可选择通知示例，预览标题、正文和富文本效果；**通知模板** 恢复旧版 Jinja2 模板常用写法的兼容性，升级时保留可兼容的自定义标题和正文。影视通知可引用当前季的海报和演员，音乐通知和文件重命名可使用专辑发行类型及子类型；**QQ 机器人** 可按连接开启群聊上下文，让群内 @ 机器人时…",
+          "updated_at": "2026-12-18T12:21:29+08:00",
+          "os_min_version": "1.1.3104",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.6/moviepilot-3.3.6-amd64.fpk",
+              "size": 50172241
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.6/moviepilot-3.3.6-arm64.fpk",
+              "size": 50125612
+            }
+          }
+        },
         "3.3.5": {
           "changelog": "v3.3.5\n1.上游 MoviePilot v3.3.5 更新内容——**通知模板可用变量更多。** 可在模板中引用更多媒体、种子和分集信息。选择一条下载、整理或订阅记录后，预览会显示该记录可用的变量及取值，试发使用与预览相同的数据；**通知渠道会提示密钥是否已配置。** 在网页端编辑通知连接时，已保存的令牌和密钥会显示配置状态。可编辑的密钥字段留空会保留原值；**修复网页端智能助手的图片对话。** 上传图片提问、打开含图片的历史会话继续聊天时，助手能读取仍可用的附…",
           "updated_at": "2026-12-16T07:22:35+08:00",
@@ -275,21 +290,6 @@
             "arm": {
               "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.1/moviepilot-3.3.1-arm64.fpk",
               "size": 236128825
-            }
-          }
-        },
-        "3.2.18": {
-          "changelog": "v3.2.18\n1.上游 MoviePilot v3.2.18 更新内容——**音乐整理**：高级设置新增默认关闭的「艺人规范名归一」，可按 MusicBrainz 统一整理目录与音频标签中的艺人署名；支持中文或拉丁别名回退策略，相关输入项和开关也重新分组…；**订阅活动**：支持按天查看、筛选指定日期，以及一键展开或收起；每天独立加载、分页和重试，查找历史活动更方便；**界面外观**：网页端毛玻璃效果调整为默认关闭，仍可在主题设置中按需开启",
-          "updated_at": "2026-12-02T05:26:36+08:00",
-          "os_min_version": "1.1.3104",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.18/moviepilot-3.2.18-amd64.fpk",
-              "size": 244238136
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.2.18/moviepilot-3.2.18-arm64.fpk",
-              "size": 235981108
             }
           }
         }
@@ -508,6 +508,23 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
+        "1.19.35": {
+          "changelog": "**Full Changelog**: https://github.com/sushazhi/fnos-mihomo/compare/v1.19.34.3...v1.19.35",
+          "updated_at": "2026-12-18T12:22:10+08:00",
+          "os_min_version": "1.1.3100",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.35/mihomo-1.19.35-amd64.fpk",
+              "size": 33596276,
+              "sha256": "619b9cc361aa51859367915d4323b812aa01f7001df88ebb9b806f07759fcd11"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.35/mihomo-1.19.35-arm64.fpk",
+              "size": 31570773,
+              "sha256": "43fd94eeea16ee17e491252d3e223ac468e8294c27d23ddb568fcb4fabd656c6"
+            }
+          }
+        },
         "1.19.34-11": {
           "changelog": "**Full Changelog**: https://github.com/sushazhi/fnos-mihomo/compare/v1.19.34.3...v1.19.34-11",
           "updated_at": "2026-12-12T01:32:57+08:00",
@@ -556,23 +573,6 @@
               "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.34/mihomo-1.19.34-arm64.fpk",
               "size": 31369757,
               "sha256": "c8e3de30a44089bfe7c73f5a0ad4a6cd45680534cd52d2198232c73e5aa0c68b"
-            }
-          }
-        },
-        "1.19.33.2": {
-          "changelog": "**Full Changelog**: https://github.com/sushazhi/fnos-mihomo/compare/v1.19.33.1...v1.19.33.2",
-          "updated_at": "2026-11-06T16:53:05+08:00",
-          "os_min_version": "1.1.3100",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.33.2/mihomo-1.19.33.2-amd64.fpk",
-              "size": 33517357,
-              "sha256": "0bd9304638a687235235711facccfd07feb113770f5eb16a5283d966ddc106ce"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.33.2/mihomo-1.19.33.2-arm64.fpk",
-              "size": 31501775,
-              "sha256": "cac3230bd844a53b1e5a52c6799699376b9d7f74e653db4a3be644778a4469ed"
             }
           }
         }
