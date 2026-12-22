@@ -202,6 +202,21 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
+        "3.3.8": {
+          "changelog": "同步上游 v3.3.8",
+          "updated_at": "2026-12-22T18:26:14+08:00",
+          "os_min_version": "1.1.3104",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.8/moviepilot-3.3.8-amd64.fpk",
+              "size": 50509580
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.8/moviepilot-3.3.8-arm64.fpk",
+              "size": 50450930
+            }
+          }
+        },
         "3.3.7": {
           "changelog": "同步上游 v3.3.7",
           "updated_at": "2026-12-21T19:41:32+08:00",
@@ -244,21 +259,6 @@
             "arm": {
               "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.5/moviepilot-3.3.5-arm64.fpk",
               "size": 50044233
-            }
-          }
-        },
-        "3.3.4": {
-          "changelog": "v3.3.4\n1.上游 MoviePilot v3.3.4 更新内容——＞ **升级前请备份自定义通知模板。** 系统会自动迁移兼容的模板。若某个场景使用了旧版 Markdown 富文本，或模板无法转换，该场景会恢复默认模板，升级后需重新配置；**通知模板支持预览和试发**。下载、入库、添加订阅和订阅完成四种通知都可分别编辑标题、正文和 HTML 富文本。可插入变量，用真实记录预览效果，没有历史记录也能保存模板；**全局通知设置直接显示在「消息 & 交互」页面**。修…",
-          "updated_at": "2026-12-15T12:41:50+08:00",
-          "os_min_version": "1.1.3104",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.4/moviepilot-3.3.4-amd64.fpk",
-              "size": 50061444
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.4/moviepilot-3.3.4-arm64.fpk",
-              "size": 50016372
             }
           }
         }
