@@ -131,21 +131,6 @@
               "size": 41883300
             }
           }
-        },
-        "5.3.0.1": {
-          "changelog": "v5.3.0.1\n1. 修复启动后 1 秒自动退出、误报“端口被占用”（残留实例锁与异常目录权限）\n2. 修复 MCP 服务鉴权失效（AI 客户端一律 401）与复制 API Key 为空",
-          "updated_at": "2026-10-29T20:25:06+08:00",
-          "os_min_version": "1.1.3104",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-qbittorrent/releases/download/v5.3.0.1/qbittorrent-5.3.0.1-amd64.fpk",
-              "size": 41827476
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-qbittorrent/releases/download/v5.3.0.1/qbittorrent-5.3.0.1-arm64.fpk",
-              "size": 41527945
-            }
-          }
         }
       },
       "preview_urls": [
@@ -477,6 +462,23 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
+        "1.19.36": {
+          "changelog": "**Full Changelog**: https://github.com/sushazhi/fnos-mihomo/compare/v1.19.35...v1.19.36",
+          "updated_at": "2026-12-25T16:30:24+08:00",
+          "os_min_version": "1.1.3100",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.36/mihomo-1.19.36-amd64.fpk",
+              "size": 35937835,
+              "sha256": "7ec4f005185480a3d06552e93985363ae74649572cf8680d2d58bd5d07b0cfea"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.36/mihomo-1.19.36-arm64.fpk",
+              "size": 33705014,
+              "sha256": "61370fc92fca7bfe3faf0b3c5de47ae2b269de81bb3454582654ba25f9ea45c3"
+            }
+          }
+        },
         "1.19.35": {
           "changelog": "**Full Changelog**: https://github.com/sushazhi/fnos-mihomo/compare/v1.19.34.3...v1.19.35",
           "updated_at": "2026-12-18T12:22:10+08:00",
@@ -525,23 +527,6 @@
               "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.34.3/mihomo-1.19.34.3-arm64.fpk",
               "size": 31475561,
               "sha256": "f0d4662fe8c290582127169722f01f7c242e538816ffde2bce0f82038e61c49c"
-            }
-          }
-        },
-        "1.19.34": {
-          "changelog": "**Full Changelog**: https://github.com/sushazhi/fnos-mihomo/compare/v1.19.33.2...v1.19.34",
-          "updated_at": "2026-11-13T17:00:27+08:00",
-          "os_min_version": "1.1.3100",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.34/mihomo-1.19.34-amd64.fpk",
-              "size": 33397621,
-              "sha256": "1437b92012d61ce1384edd840e2522472a8f6b5df4acdec15f488fef9481d143"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-mihomo/releases/download/v1.19.34/mihomo-1.19.34-arm64.fpk",
-              "size": 31369757,
-              "sha256": "c8e3de30a44089bfe7c73f5a0ad4a6cd45680534cd52d2198232c73e5aa0c68b"
             }
           }
         }
