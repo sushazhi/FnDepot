@@ -187,6 +187,21 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
+        "3.4.0": {
+          "changelog": "同步上游 v3.4.0",
+          "updated_at": "2026-12-29T19:14:50+08:00",
+          "os_min_version": "1.1.3104",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.4.0/moviepilot-3.4.0-amd64.fpk",
+              "size": 26036822
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.4.0/moviepilot-3.4.0-arm64.fpk",
+              "size": 25983073
+            }
+          }
+        },
         "3.3.8": {
           "changelog": "同步上游 v3.3.8",
           "updated_at": "2026-12-22T18:26:14+08:00",
@@ -231,21 +246,6 @@
               "size": 50125612
             }
           }
-        },
-        "3.3.5": {
-          "changelog": "v3.3.5\n1.上游 MoviePilot v3.3.5 更新内容——**通知模板可用变量更多。** 可在模板中引用更多媒体、种子和分集信息。选择一条下载、整理或订阅记录后，预览会显示该记录可用的变量及取值，试发使用与预览相同的数据；**通知渠道会提示密钥是否已配置。** 在网页端编辑通知连接时，已保存的令牌和密钥会显示配置状态。可编辑的密钥字段留空会保留原值；**修复网页端智能助手的图片对话。** 上传图片提问、打开含图片的历史会话继续聊天时，助手能读取仍可用的附…",
-          "updated_at": "2026-12-16T07:22:35+08:00",
-          "os_min_version": "1.1.3104",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.5/moviepilot-3.3.5-amd64.fpk",
-              "size": 50092060
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-MoviePilot/releases/download/v3.3.5/moviepilot-3.3.5-arm64.fpk",
-              "size": 50044233
-            }
-          }
         }
       },
       "preview_urls": [
@@ -275,6 +275,23 @@
       "is_docker": false,
       "service_port": "3065",
       "releases": {
+        "3.7.8": {
+          "changelog": "v3.7.8\n1.上游 agent2api v3.7.8 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
+          "updated_at": "2026-12-29T19:16:51+08:00",
+          "os_min_version": "1.2.0401",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.7.8/agent2api-3.7.8-amd64.fpk",
+              "size": 35200417,
+              "sha256": "58cd096fbe52390464d4d3bbbd6e72f532e6d34f0ed3ffd0aa14f1581b2bfb82"
+            },
+            "arm": {
+              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.7.8/agent2api-3.7.8-arm64.fpk",
+              "size": 33168194,
+              "sha256": "b6fe18607c4acd9924864b7e8c63d7039206d68483c9e41d473b79e942c80ec9"
+            }
+          }
+        },
         "3.7.7": {
           "changelog": "v3.7.7\n1.上游 agent2api v3.7.7 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
           "updated_at": "2026-12-27T18:29:48+08:00",
@@ -323,23 +340,6 @@
               "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.7.5/agent2api-3.7.5-arm64.fpk",
               "size": 32393853,
               "sha256": "fc19754d48fd715da6492e0debd2f557a2501c7c61a2a634f6739fdbd6acaa13"
-            }
-          }
-        },
-        "3.7.4": {
-          "changelog": "v3.7.4\n1.上游 agent2api v3.7.4 原样集成（零源码改动），二进制与面板取自上游官方 Linux 服务端包\n2.本条目由 GitHub Actions 定时检查上游后自动生成",
-          "updated_at": "2026-12-20T17:32:41+08:00",
-          "os_min_version": "1.2.0401",
-          "packages": {
-            "x86": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.7.4/agent2api-3.7.4-amd64.fpk",
-              "size": 33907353,
-              "sha256": "162ddaa9d4afe22597b47392e1b7a1cba58a7dfdefc523898b253427691b700f"
-            },
-            "arm": {
-              "download_url": "https://github.com/sushazhi/fnos-agent2api/releases/download/v3.7.4/agent2api-3.7.4-arm64.fpk",
-              "size": 32067834,
-              "sha256": "4c87dbeded8d6c08f808fbd3b71d20c0a13acfedadaee0c342f1de8d14ed1ed9"
             }
           }
         }
